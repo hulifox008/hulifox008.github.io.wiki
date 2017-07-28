@@ -43,6 +43,8 @@ Then at u-boot command line:
     nand erase.spread 0x800000 0x400000
     nand write 0x43000000 0x800000 0x400000
 ```
+**Note:** The image write size should be up-aligned to NAND page size. Above command just uses 0x400000, which is more than enough.
+
 ## Build kernel/rootfs from yocoto
 
 ## Set usb net.
